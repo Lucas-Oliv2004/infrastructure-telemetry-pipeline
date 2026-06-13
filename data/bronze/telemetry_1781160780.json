@@ -1,0 +1,82 @@
+[
+    {
+        "server_id": "srv-001",
+        "hostname": "prod-app-srv-001.internal",
+        "ip_address": "10.0.1.11",
+        "infrastructure": {
+            "region": "us-west-2",
+            "instance_type": "m5.large",
+            "os": "Ubuntu 22.04 LTS"
+        },
+        "collected_at_unix": 1781160780,
+        "metrics": {
+            "cpu_usage_percent": 22.4,
+            "memory_usage_percent": 60.27,
+            "disk_read_ops_per_sec": 888
+        }
+    },
+    {
+        "server_id": "srv-002",
+        "hostname": "prod-app-srv-002.internal",
+        "ip_address": "10.0.1.12",
+        "infrastructure": {
+            "region": "eu-west-1",
+            "instance_type": "c5.xlarge",
+            "os": "Ubuntu 22.04 LTS"
+        },
+        "collected_at_unix": 1781160780,
+        "metrics": {
+            "cpu_usage_percent": 24.77,
+            "memory_usage_percent": 66.21,
+            "disk_read_ops_per_sec": 1002
+        }
+    },
+    {
+        "server_id": "srv-003",
+        "hostname": "prod-app-srv-003.internal",
+        "ip_address": "10.0.1.13",
+        "infrastructure": {
+            "region": "us-east-1",
+            "instance_type": "t3.medium",
+            "os": "Ubuntu 22.04 LTS"
+        },
+        "collected_at_unix": 1781160780,
+        "metrics": {
+            "cpu_usage_percent": 90.13,
+            "memory_usage_percent": 93.8,
+            "disk_read_ops_per_sec": 891
+        }
+    },
+    {
+        "server_id": "srv-004",
+        "hostname": "prod-app-srv-004.internal",
+        "ip_address": "10.0.1.14",
+        "infrastructure": {
+            "region": "us-west-2",
+            "instance_type": "m5.large",
+            "os": "Ubuntu 22.04 LTS"
+        },
+        "collected_at_unix": 1781160780,
+        "metrics": {
+            "cpu_usage_percent": 31.43,
+            "memory_usage_percent": 36.83,
+            "disk_read_ops_per_sec": 3518
+        }
+    },
+    {
+        "server_id": "srv-005",
+        "hostname": "prod-app-srv-005.internal",
+        "ip_address": "10.0.1.15",
+        "infrastructure": {
+            "region": "eu-west-1",
+            "instance_type": "c5.xlarge",
+            "os": "Ubuntu 22.04 LTS"
+        },
+        "collected_at_unix": 1781160780,
+        "metrics": {
+            "cpu_usage_percent": 64.35,
+            "memory_usage_percent": 60.86,
+            "disk_read_ops_per_sec": 1611
+        }
+    }
+]
