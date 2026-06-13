@@ -137,5 +137,3 @@ The optimized analytical datasets living inside the Gold layer directly fuel a p
 ![NOC Dashboard](images/infrastructure_noc_dashboard.png)
 
 ---
-
-```
