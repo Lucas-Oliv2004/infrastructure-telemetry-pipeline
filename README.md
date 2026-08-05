@@ -76,6 +76,16 @@ This pipeline is highly adaptable and can be easily modified to ingest your own 
 4. **Run and Refresh:** Execute `main.py` to process your customized datasets straight into the Gold Parquet layer, making it instantly available for DuckDB and Power BI tracking.
 
 ---
+## Configuring the Dashboard (Power BI)
+
+The dashboard uses a `ProjectPath` parameter to locate the Parquet files in the Gold layer. Since Power BI Desktop cannot automatically detect the project's directory, this parameter must be set manually after cloning the repository:
+
+1. Open `dashboard/infrastructure_noc_dashboard.pbix`
+2. Go to **Home → Transform Data → Edit Parameters**
+3. Under `ProjectPath`, replace the value with the path where you cloned the repository (e.g., `C:\Users\YourUser\projects\infrastructure-telemetry-pipeline`)
+4. Click **Apply**, then **Refresh** to reload the data
+
+---
 
 ## Setup & How to Run
 
